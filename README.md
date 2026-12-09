@@ -8,6 +8,25 @@ purpose is protecting unpublished work is the only architecture that makes sense
 
 MIT licensed.
 
+## Try it
+
+The live version runs at [withnate.co.uk/tools/watermarker](https://withnate.co.uk/tools/watermarker/). Nothing is uploaded: the file stays in your browser.
+
+## Run it locally
+
+Needs Node.js 20 or newer and git.
+
+```bash
+git clone https://github.com/N-Graves/withnate-watermarker.git
+cd withnate-watermarker
+npm ci
+npm run demo
+```
+
+Then open http://localhost:4175/demo/ . The demo page is `demo/index.html`, served with the freshly built files from `dist/`.
+
+To use it on your own site, run `npm run build`, copy the contents of `dist/` to your site, and add the markup described under Integration below.
+
 ## The two things that make it different
 
 Most free watermarkers stamp a fixed-colour mark on the image and leave you to notice when it has
@@ -141,6 +160,16 @@ markup, and the filename is only ever used for the download's suggested name.
 There are no bundled marks and no preset list. The mark is always the visitor's own text or their own
 upload, so nobody's brand can be applied to somebody else's work through this.
 
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run build` | Build into `dist/` |
+| `npm run test` | Run the tests |
+| `npm run lint` | Type-check (`tsc --noEmit`) |
+| `npm run smoke` | Build, then run the smoke check against the built output |
+| `npm run demo` | Build, then serve the demo page locally |
+
 ## Testing
 
 ```bash
@@ -160,6 +189,10 @@ overlap turned out to be a six-line helper whose options genuinely differ — th
 `willReadFrequently` for repeated reads, this one must not, because the hint pessimises GPU-backed
 drawing — and this tool must never downscale, since it outputs the image rather than measuring it.
 Extracting on that would have been extracting the wrong abstraction.
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem or send a change, and [SECURITY.md](SECURITY.md) for reporting a vulnerability privately. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
