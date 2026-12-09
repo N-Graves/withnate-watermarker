@@ -1,5 +1,7 @@
 # withnate-watermarker
 
+[![CI](https://github.com/N-Graves/withnate-watermarker/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/withnate-watermarker/actions/workflows/ci.yml)
+
 Put a watermark on your artwork before you post it — text or a logo, either one large mark or tiled
 so a crop cannot remove it.
 
